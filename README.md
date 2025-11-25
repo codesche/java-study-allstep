@@ -1,34 +1,67 @@
-# Java 기본 강의 자료 (비전공자 대상)
+# Java 강의 요약 (1강 & 2강)
 
-이 저장소는 비전공자 교육생을 위한 **Java 입문 강의 자료**입니다.  
-간단한 콘솔 프로그램 작성부터 OOP, 그리고 미니 프로젝트까지 단계적으로 구성되어 있습니다.
+1강과 2강 내용을 표와 함께 정리한 문서.
 
----
+------------------------------------------------------------------------
 
-## 📚 강의 구성
+## ✨ 1강 핵심 정리
 
-- **1강 – 첫 Java 프로그램**
-- **2강 – 자료형 & 연산자 + Scanner 입력**
+### 배운 내용
 
-> 다음 강의(조건문, 반복문 등)는 추후 업데이트 예정입니다.
+-   프로그래밍이란?
+-   Java 프로그램 구조
+-   `System.out.println()` 사용법
+-   변수의 개념
 
----
+### 예시 코드
 
-# ✨ 1강. Java 개발 환경 & 첫 번째 프로그램
-
-## 🎯 학습 목표
-- 프로그래밍이 무엇인지 이해한다
-- Java 프로그램의 기본 구조를 이해한다
-- Hello World 출력 프로그램을 작성한다
-- 변수 개념을 맛본다
-
----
-
-## 📌 Java 프로그램 구조
-
-```java
+``` java
 public class Main {
     public static void main(String[] args) {
         System.out.println("Hello, Java!");
+
+        int age = 20;
+        String name = "홍길동";
+        System.out.println("이름: " + name + ", 나이: " + age);
     }
 }
+```
+
+------------------------------------------------------------------------
+
+## ✨ 2강 핵심 정리
+
+### ✔ 주요 개념
+
+-   자료형(int, double, boolean, char, String)
+-   산술 연산자(+, -, \*, /, %)
+-   문자열 vs 숫자 구분
+-   키보드 입력: Scanner
+
+### ✔ 예시 코드
+
+``` java
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("첫 번째 숫자: ");
+        int a = sc.nextInt();
+
+        System.out.print("두 번째 숫자: ");
+        int b = sc.nextInt();
+
+        System.out.println("합: " + (a + b));
+        System.out.println("곱: " + (a * b));
+    }
+}
+```
+
+------------------------------------------------------------------------
+
+## 간단 요약
+
+-   **1강:** "Java는 이렇게 실행됩니다!" 기본 구조 + 출력 + 변수
+-   **2강:** "Java에서 자료는 이렇게 저장됩니다!" 자료형 + 연산 + 입력
